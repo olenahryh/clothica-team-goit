@@ -3,16 +3,16 @@ import { Feedback } from './feedback';
 import { GENDERS } from '@/constants/gender';
 
 export type Good = {
-  goodId: string;
+  _id: string;
   name: string;
   category: string;
   image: string;
   price: { value: number; currency: string };
-  size: typeof SIZES[number];
+  size: (typeof SIZES)[number];
   description?: string;
   feedbacks?: [Feedback];
   prevDescription?: string;
-  gender: typeof GENDERS[number];
+  gender: (typeof GENDERS)[number];
   characteristics: string;
-  };
+};
 
